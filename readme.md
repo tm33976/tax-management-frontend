@@ -46,6 +46,17 @@ Tax-management/
 ├── next.config.mjs
 └── tsconfig.json
 ```
+## Environment Variables
+
+This project requires the following environment variables:
+
+- `NEXT_PUBLIC_TAXES_API_URL`
+- `NEXT_PUBLIC_COUNTRIES_API_URL`
+
+These are **public client-side variables** and are not secrets.
+
+
+
 
 ## External Dependencies (Critical)
 
